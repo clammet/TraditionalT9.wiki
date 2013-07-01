@@ -8,4 +8,4 @@ Hotkeys: [[Hotkeys]]
 ### Notes
 * Developed and tested on a Softbank 007SH J, I can only hope and assume it'll work on other numerical keypad-like phones.
 * Default CandidateView is ugly. If someone can make a better one feel free. (A vertical display would be nicer/more logical from the "traditional t9" perspective.)
-* Since the 007SH J is Android 2.3 I've targeted 2.3. 
+* Since the 007SH J is Android 2.3 I've targeted 2.3. (Google Play says this works on "1.6 and up" but I have no idea.)
