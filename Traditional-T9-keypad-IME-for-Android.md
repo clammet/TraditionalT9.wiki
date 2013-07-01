@@ -3,7 +3,7 @@ This is a Input Method Editor for Android that implements predictive text using 
 
 Available on Google Play: [Traditional T9 Keypad IME](https://play.google.com/store/apps/details?id=org.nyanya.android.traditionalt9)
 
-Hotkeys: [Hotkeys]
+Hotkeys: [[Hotkeys]]
 
 ### Notes
 * Developed and tested on a Softbank 007SH J, I can only hope and assume it'll work on other numerical keypad-like phones.
