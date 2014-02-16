@@ -1,5 +1,6 @@
 **Soft Left Key:**  
-Insert symbol or Add word depending on state and context. (Add word only available in LANG input mode.)
+Insert symbol or Add word depending on state and context.  
+(Add word only available in LANG input mode.)
 
 **Soft Right Key:**  
 Short press: Cycle input modes (LANG->ALPHA->123)  
