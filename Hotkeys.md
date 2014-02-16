@@ -7,8 +7,8 @@ Long press: Bring up the T9 preference screen
 
 **Star (*):**  
 Short press: Change case  
-Long press: Change language (if multiple languages enabled)
-(Bring up smiley insert dialog if single language enabled)
+Long press: Change language (if multiple languages enabled)  
+(Bring up smiley insert dialog if single language enabled)  
 (In numeral input mode: Insert star (*) )
 
 **Hash/Pound (#):**  
