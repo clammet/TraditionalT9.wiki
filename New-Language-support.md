@@ -11,6 +11,7 @@ To support a new language one needs to:
  * Add the LangCode of the language in the `LANGS` String array
 * Add translations for [arrays.xml](/Clam-/TraditionalT9/blob/master/res/values/arrays.xml) and [strings.xml](/Clam-/TraditionalT9/blob/master/res/values/strings.xml) (AndroidStudio has a cute/nice Translation Editor which might be handy)
   * When editing arrays.xml, new language should be added in `pref_lang_titles` for all existing languages, and assigned a new value in `pref_lang_values`. New language should be added after existing ones. The `*_values` arrays only need to be edited in the original `values/` directory. Translation files do not need the `*_values` arrays.
+  * Also make sure the new language is added to `pref_loaduserdictdesc`
 * Find a suitable dictionary and add it to [assets](/Clam-/TraditionalT9/tree/master/assets)
 
 That should be it? I hope.
