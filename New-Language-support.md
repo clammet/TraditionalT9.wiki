@@ -13,5 +13,6 @@ To support a new language one needs to:
   * When editing arrays.xml, new language should be added in `pref_lang_titles` for all existing languages, and assigned a new value in `pref_lang_values`. New language should be added after existing ones. The `*_values` arrays only need to be edited in the original `values/` directory. Translation files do not need the `*_values` arrays.
   * Also make sure the new language is added to `pref_loaduserdictdesc`
 * Find a suitable dictionary and add it to [assets](/Clam-/TraditionalT9/tree/master/assets)
+* Finally get translation for [playstore.txt](/Clam-/TraditionalT9/tree/master/store-res/playstore.txt)
 
 That should be it? I hope.
