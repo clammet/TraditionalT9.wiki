@@ -3,3 +3,6 @@ https://github.com/Clam-/TraditionalT9/blob/master/keymap.txt.sample
 Use an app that reports keycodes and map the desired keys to their physical numerical keycode.
 
 Place keymap.txt on the SD card in the location where backups are also stored. (Should be SDcard/traditionalt9/ but you can double check by using Settings to "Backup dictionary." Where the backup is stored is where the keymap file will be read from.)
+
+http://developer.android.com/reference/android/view/KeyEvent.html  
+May be useful for reference.
