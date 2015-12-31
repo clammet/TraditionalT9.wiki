@@ -1,3 +1,9 @@
+**DPAD UP:**  
+Scroll suggestions left  
+
+**DPAD DOWN:**  
+Scroll suggestions right  
+
 **Soft Left Key:**  
 Insert symbol or Add word depending on state and context.  
 (Add word only available in LANG input mode.)
