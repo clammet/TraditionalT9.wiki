@@ -1,6 +1,6 @@
-https://github.com/Clam-/TraditionalT9/blob/master/keymap.txt.sample
+Reference example: https://github.com/Clam-/TraditionalT9/blob/master/keymap.txt.sample
 
-Use an app that reports keycodes and map the desired keys to their physical numerical keycode.
+Use an app that reports keycodes and map the original keycodes to the keycode of the key you wish to remap the original key to.
 
 Place keymap.txt on the SD card in the location where backups are also stored. (Should be SDcard/traditionalt9/ but you can double check by using Settings to "Backup dictionary." Where the backup is stored is where the keymap file will be read from.)
 
