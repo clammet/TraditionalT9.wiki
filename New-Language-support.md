@@ -7,6 +7,7 @@ To support a new language one needs to:
  * New array needs to be made to tell where the capital letters start in that array.
 * modify [LangHelper.java](/Clam-/TraditionalT9/blob/master/src/org/nyanya/android/traditionalt9/LangHelper.java)
  * Add new entry in `ICONMAP`
+ * Get Icon descriptions so can get new mode icons made (e.g. "Ab", "En", "12" for English modes)
  * Add new LANGUAGE enum entry e.g. `FR(3,5)` (index, id) Where index is index in arrays like LOCALES, and id is the identifier used in the database and such. The latter should never change unless database update is done.
   * Make sure new id matches [const.xml](/Clam-/TraditionalT9/blob/master/res/values/const.xml)
  * Add the LOCALE of the language in the `LOCALES` Locale array
